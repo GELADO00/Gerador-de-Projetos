@@ -132,5 +132,5 @@ create policy minhas_respostas on respostas for all to authenticated
 
 -- ===== Matérias iniciais =====
 insert into materias (nome) values
-  ('Língua Portuguesa'), ('Raciocínio Lógico'), ('Informática'),
+  ('Língua Portuguesa'), ('Raciocínio Lógico Matemático'), ('Informática'),
   ('Direito Constitucional'), ('Direito Administrativo');
