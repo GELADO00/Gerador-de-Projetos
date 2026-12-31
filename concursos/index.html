@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2dce57">
+<title>Meu Gabarito</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%232dce57'/><path d='M9 17l5 5 10-12' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#2dce57;--verde2:#1d993e;--verde3:#125c2a;--vclaro:#e7f9ec;--fundo:#fffffb;--txt:#4b4b4b;--sub:#6f6f6f;--linha:#e5e5e5;
+--azul:#84d8ff;--azul2:#1687bd;--amar:#ffc94d;--roxo:#c5b3ff;--verm:#e5484d;--vermc:#ffeceb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--txt);font:400 16px/1.6 Nunito,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:"Averia Serif Libre",Georgia,serif;font-weight:700;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:32px}h2{font-size:22px}p{margin:0}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:var(--verde2);font-weight:800;text-decoration:none}
+:focus-visible{outline:3px solid var(--azul2);outline-offset:2px}
+.sub{color:var(--sub)}.mini{font-size:14px}.row{display:flex;align-items:center;gap:12px}.wrap{flex-wrap:wrap}.sp{justify-content:space-between}
+.btn{display:block;width:100%;min-height:50px;padding:10px 22px;border-radius:16px;border:2px solid var(--linha);border-bottom-width:6px;background:#fff;color:var(--verde3);font-weight:800;font-size:15px;letter-spacing:.8px;text-transform:uppercase;text-align:center}
+.btn:active:not(:disabled){transform:translateY(3px);border-bottom-width:3px;margin-bottom:3px}
+.btn.v{background:var(--verde);border-color:var(--verde) var(--verde) var(--verde2);color:#fff;text-shadow:0 1px 1px #125c2a80}
+.btn.r{background:var(--verm);border-color:var(--verm) var(--verm) #a92b30;color:#fff}
+.btn:disabled{background:#ececec;border-color:#ececec #ececec #d9d9d9;color:#8a8a8a;text-shadow:none;cursor:default}
+.btn.auto{width:auto}
+.card{background:#fff;border:2px solid var(--linha);border-bottom-width:6px;border-radius:24px;padding:20px}
+.azul{border-color:var(--azul)}.amar{border-color:var(--amar)}.roxo{border-color:var(--roxo)}
+.barra{height:14px;border-radius:9px;background:#ececec;overflow:hidden;flex:1}.barra i{display:block;height:100%;border-radius:9px;background:var(--verde);transition:width .4s}
+/* entrada */
+.ent{min-height:100vh;display:grid;place-items:center;padding:70px 16px 120px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 40%,#e7f9ec,#fffffb 65%)}
+.ent svg.onda{position:absolute;bottom:0;left:0;width:100%;height:34vh}
+.ent .card{width:min(448px,100%);padding:56px 36px 28px;border-radius:32px;text-align:center;position:relative;z-index:1}
+.selo{position:absolute;top:-44px;left:50%;margin-left:-44px;width:88px;height:88px;border-radius:26px;border:2px solid var(--linha);border-bottom-width:6px;background:#fff;display:grid;place-items:center}
+.ent form{display:grid;gap:12px;margin:24px 0 18px;text-align:left}
+input,select{width:100%;min-height:50px;border:2px solid var(--linha);border-radius:14px;padding:8px 14px;background:#fff}
+label{font-weight:700;font-size:14px;display:grid;gap:4px}
+.lk{background:none;border:0;padding:6px;color:var(--verde2);font-weight:800}
+.msg{border-radius:14px;padding:10px 14px;font-weight:700;font-size:15px;background:var(--vclaro);color:var(--verde3)}.msg.e{background:var(--vermc);color:#a92b30}
+/* app */
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100vh}
+nav{border-right:2px solid var(--linha);padding:26px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:6px;background:#fff}
+.logo{font:700 23px "Averia Serif Libre",serif;color:var(--verde2);display:flex;gap:9px;align-items:center;padding:0 10px 20px}
+nav a.it,nav button.it{display:flex;align-items:center;gap:14px;padding:11px 14px;border-radius:14px;border:2px solid transparent;color:var(--sub);font-weight:800;background:none;text-align:left}
+nav .it.on{background:var(--vclaro);border-color:#a9e9ba;color:var(--verde3)}
+nav .it span{font-size:21px}nav .sair{margin-top:auto}
+main{padding:34px 28px 60px;width:100%;max-width:960px;margin:0 auto;min-width:0}
+.gr{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(262px,1fr))}
+.gr2{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(262px,1fr));margin:22px 0 32px}
+a.card{color:inherit;font-weight:400;display:grid;gap:12px}a.card:hover{border-color:var(--verde)}
+.ico{font-size:32px;line-height:1}
+.dias{display:flex;gap:6px;margin-top:12px}.dias div{flex:1;text-align:center;font-size:12px;font-weight:800;color:var(--sub)}.dias b{display:grid;place-items:center;height:28px;border-radius:10px;background:#f0f0ee;margin-top:2px}.dias .ok b{background:var(--amar);color:#5c3f00}
+.lista{display:grid;gap:14px;margin-top:14px}
+.chk{display:flex;align-items:center;gap:12px;font-weight:700;font-size:16px;cursor:pointer}.chk input{width:22px;min-height:22px;height:22px;accent-color:var(--verde2);flex:none}
+.filtros{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:14px 0}
+/* treino */
+.tr{max-width:760px;margin:0 auto;padding:18px 18px 200px}
+.x{border:0;background:none;font-size:24px;color:var(--sub);width:44px;height:44px}
+.tag{display:inline-block;border-radius:10px;padding:3px 10px;font-size:13px;font-weight:800;background:#f1f1ee;color:var(--sub)}
+.enun{font-size:18px;margin:16px 0 20px}.enun p+p{margin-top:10px}.enun img{max-width:100%;border-radius:14px;border:2px solid var(--linha);display:block;margin:12px auto}
+.enun table{border-collapse:collapse;margin:12px 0}.enun td{border:2px solid var(--linha);padding:5px 14px}.enun tr:first-child{font-weight:800;background:#f6f6f3}
+details.card{padding:14px 18px;margin-top:16px}summary{font-weight:800;cursor:pointer;color:var(--azul2)}details .enun{font-size:16px;max-height:46vh;overflow:auto;margin:10px 0 0}
+.op{display:flex;gap:8px;margin-bottom:12px;align-items:stretch}
+.op .o{flex:1;display:flex;gap:14px;align-items:center;text-align:left;background:#fff;border:2px solid var(--linha);border-bottom-width:5px;border-radius:18px;padding:12px 14px;min-width:0;overflow-wrap:anywhere}
+.op .o b{flex:none;width:34px;height:34px;border-radius:11px;border:2px solid var(--linha);display:grid;place-items:center;color:var(--sub)}
+.op .o:hover:not(:disabled){background:#f8fcf9}.op .o.sel{border-color:var(--azul2);background:#eef9ff}.op .o.sel b{border-color:var(--azul2);color:var(--azul2)}
+.op .o.ok{border-color:var(--verde);background:var(--vclaro)}.op .o.ok b{background:var(--verde2);border-color:var(--verde2);color:#fff}
+.op .o.no{border-color:var(--verm);background:var(--vermc)}.op .o.no b{background:var(--verm);border-color:var(--verm);color:#fff}
+.op .o:disabled{color:inherit;cursor:default}.op.cut .o{opacity:.45;text-decoration:line-through}
+.op .c{border:0;background:none;width:40px;color:var(--sub);font-size:18px;border-radius:12px}
+.pe{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid var(--linha);padding:16px 18px calc(16px + env(safe-area-inset-bottom));max-height:62vh;overflow:auto}
+.pe>div{max-width:724px;margin:0 auto;display:grid;gap:12px}.pe.ok{background:var(--vclaro);border-color:#a9e9ba}.pe.ok h2{color:var(--verde3)}.pe.no{background:var(--vermc);border-color:#ffc9c7}.pe.no h2{color:#a92b30}
+.fim{text-align:center;display:grid;gap:18px;justify-items:center;padding-top:8vh}.fim .num{font:700 64px "Averia Serif Libre",serif;color:var(--verde2);line-height:1}
+@media(max-width:760px){.app{display:block}nav{position:fixed;z-index:5;top:auto;bottom:0;left:0;right:0;height:auto;flex-direction:row;border:0;border-top:2px solid var(--linha);padding:8px 8px calc(8px + env(safe-area-inset-bottom));justify-content:space-around}
+nav .logo{display:none}nav a.it,nav button.it{flex-direction:column;gap:0;padding:6px 10px;font-size:12px}nav .sair{margin:0}main{padding:24px 16px 120px}h1{font-size:27px}.ent .card{padding:56px 22px 22px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="raiz"><p style="padding:40px;text-align:center">Carregando…</p></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const NOME='Meu Gabarito', TAM=10;
+// Chave pública: pode ficar no navegador. Quem protege os dados é o RLS do banco.
+const sb=window.supabase&&supabase.createClient('https://pfnisjfnxwiktumdeerr.supabase.co','sb_publishable_693RU0-AM9yVt9YugE6e2Q_L8NEQn-j',{auth:{flowType:'pkce'}});
+const raiz=document.getElementById('raiz'), $=s=>raiz.querySelector(s), $$=s=>[...raiz.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const ICO={'lingua-portuguesa':'📜','raciocinio-logico-matematico':'🧮','informatica':'💻','direito-constitucional':'🏛️','direito-administrativo':'⚖️','etica-no-servico-publico':'🤝','administracao':'📊','geografia':'🌎'};
+const DIF=['','Muito fácil','Fácil','Média','Difícil','Muito difícil'];
+const MARCA='<svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2dce57"/><path d="M9 17l5 5 10-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+let user=null, Q=[], M=[], R=[], T=null, recuperando=false;
+
+/* ---------- dados ---------- */
+async function tudo(f){const out=[];for(let i=0;;i+=1000){const{data,error}=await f().range(i,i+999);if(error)throw error;out.push(...data);if(data.length<1000)return out}}
+async function carregar(){
+  const [m,q,r]=await Promise.all([
+    tudo(()=>sb.from('materias').select('id,nome').order('id')),
+    tudo(()=>sb.from('questoes').select('id,materia_id,dificuldade,questao_assuntos(assuntos(nome)),prova_questoes(numero,provas(ano,bancas(sigla,nome),orgaos(sigla,nome)))').eq('anulada',false).eq('desatualizada',false).order('id')),
+    tudo(()=>sb.from('respostas').select('questao_id,respondida_em,alternativas(correta)').order('respondida_em').order('id'))]);
+  Q=q.map(x=>{const pq=x.prova_questoes[0],p=pq?.provas;return{id:x.id,m:x.materia_id,d:x.dificuldade||3,a:x.questao_assuntos.map(z=>z.assuntos.nome),
+    banca:p?.bancas?.sigla||p?.bancas?.nome||'',fonte:p?[p.bancas?.sigla||p.bancas?.nome,p.orgaos?.sigla||p.orgaos?.nome,p.ano,'Questão '+pq.numero].filter(Boolean).join(' · '):''}});
+  M=m.map(x=>({...x,slug:slug(x.nome),qs:Q.filter(q=>q.m===x.id)})).filter(x=>x.qs.length);
+  R=r.map(x=>({q:x.questao_id,t:new Date(x.respondida_em),ok:!!x.alternativas?.correta}));
+}
+const dia=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const menos=n=>{const d=new Date();d.setDate(d.getDate()-n);return d};
+function sequencia(){const s=new Set(R.map(r=>dia(r.t)));let n=0,i=s.has(dia(new Date()))?0:1;while(s.has(dia(menos(i)))){n++;i++}return n}
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+const feitas=()=>new Set(R.map(r=>r.q));
+// Revisão: errou, volta na hora; depois de acertar volta em 3 e em 7 dias; no 3º acerto seguido sai da lista.
+function revisar(){
+  const e=new Map();
+  for(const r of R){let x=e.get(r.q);if(!r.ok)e.set(r.q,{h:0,t:r.t});else if(x){x.h++;x.t=r.t}}
+  const agora=Date.now();
+  return Q.filter(q=>{const x=e.get(q.id);return x&&x.h<3&&agora>=+x.t+[0,3,7][x.h]*864e5});
+}
+/* ---------- entrada ---------- */
+function entrada(modo='entrar',aviso='',erro=false){
+  const t={entrar:['Que bom te ver!','Entre e resolva a próxima questão.','Entrar'],criar:['Crie sua conta','Seu progresso fica salvo em qualquer aparelho.','Criar conta'],
+    senha:['Esqueceu a senha?','Enviaremos um link para o seu e-mail.','Enviar link'],nova:['Nova senha','Escolha a senha que vai usar daqui em diante.','Salvar senha']}[modo];
+  raiz.innerHTML=`<div class="ent"><svg class="onda" viewBox="0 0 1280 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20C250-40 400 180 640 180S1030-40 1280 20V300H0Z" fill="#e7f9ec"/><path d="M0 80C250 10 400 230 640 230S1030 10 1280 80V300H0Z" fill="#2dce57"/></svg>
+  <div class="card"><div class="selo">${MARCA.replace(/34/g,'52')}</div><h1>${t[0]}</h1><p class="sub" style="margin-top:8px">${t[1]}</p>
+  <form>${aviso?`<p class="msg ${erro?'e':''}" role="alert">${esc(aviso)}</p>`:''}
+  ${modo!='nova'?'<label>E-mail<input name="email" type="email" autocomplete="email" required></label>':''}
+  ${modo!='senha'?`<label>Senha<input name="senha" type="password" minlength="6" autocomplete="${modo=='entrar'?'current':'new'}-password" required></label>`:''}
+  <button class="btn v">${t[2]}</button></form>
+  ${modo=='entrar'?'<button class="lk" data-m="senha">Esqueci a senha</button><hr style="border:0;border-top:1px solid var(--linha);margin:12px 0"><span class="sub">Ainda não tem conta?</span><button class="lk" data-m="criar">Criar agora</button>':modo=='nova'?'':'<button class="lk" data-m="entrar">Voltar para entrar</button>'}
+  </div></div>`;
+  $$('[data-m]').forEach(b=>b.onclick=()=>entrada(b.dataset.m));
+  $('form').onsubmit=async ev=>{
+    ev.preventDefault();const f=ev.target,b=f.querySelector('.btn');b.disabled=true;
+    const email=f.email?.value.trim(),password=f.senha?.value,volta=location.origin+location.pathname;let r;
+    try{
+      if(modo=='entrar')r=await sb.auth.signInWithPassword({email,password});
+      else if(modo=='criar')r=await sb.auth.signUp({email,password,options:{emailRedirectTo:volta}});
+      else if(modo=='senha')r=await sb.auth.resetPasswordForEmail(email,{redirectTo:volta});
+      else r=await sb.auth.updateUser({password});
+    }catch(e){r={error:e}}
+    if(r.error){const c=r.error.code,msg={invalid_credentials:'E-mail ou senha incorretos.',email_not_confirmed:'Confirme seu e-mail pelo link que enviamos e tente de novo.',user_already_exists:'Já existe uma conta com esse e-mail.',weak_password:'Use uma senha mais forte, com pelo menos 6 caracteres.',over_email_send_rate_limit:'Muitos e-mails enviados. Espere um pouco e tente de novo.',same_password:'Escolha uma senha diferente da atual.'}[c]||'Não deu certo: '+r.error.message;
+      entrada(modo,msg,true);if(email)$('[name=email]').value=email;return}
+    if(modo=='criar'&&!r.data.session)entrada('entrar','Conta criada! Confirme pelo link enviado ao seu e-mail e depois entre.');
+    else if(modo=='senha')entrada('entrar','Se esse e-mail tiver conta, o link chega em instantes.');
+    else if(modo=='nova'){recuperando=false;iniciar(user)}
+  };
+}
+/* ---------- telas ---------- */
+function casca(ativo,html){
+  const it=(h,i,n)=>`<a class="it ${ativo==h?'on':''}" href="#/${h}" ${ativo==h?'aria-current="page"':''}><span aria-hidden="true">${i}</span>${n}</a>`;
+  raiz.innerHTML=`<div class="app"><nav aria-label="Principal"><div class="logo">${MARCA}${NOME}</div>${it('','🎯','Treinar')}${it('revisar','🔁','Revisar')}${it('desempenho','📈','Desempenho')}<button class="it sair"><span aria-hidden="true">🚪</span>Sair</button></nav><main>${html}</main></div>`;
+  $('.sair').onclick=()=>sb.auth.signOut({scope:'local'});scrollTo(0,0);
+}
+function inicio(){
+  const s=sequencia(),rev=revisar().length,f=feitas(),dias=new Set(R.map(r=>dia(r.t)));
+  casca('',`<h1>O que vamos treinar hoje?</h1>
+  <div class="gr2"><div class="card amar"><div class="row"><span class="ico" aria-hidden="true">🔥</span><div><h2>${s} ${s==1?'dia seguido':'dias seguidos'}</h2><p class="sub mini">${dias.has(dia(new Date()))?'Hoje já está garantido.':'Resolva uma questão hoje para manter o ritmo.'}</p></div></div>
+  <div class="dias">${[6,5,4,3,2,1,0].map(n=>{const d=menos(n),ok=dias.has(dia(d));return`<div class="${ok?'ok':''}">${'DSTQQSS'[d.getDay()]}<b>${ok?'✓':''}</b></div>`}).join('')}</div></div>
+  <a class="card roxo" href="#/revisar"><div class="row"><span class="ico" aria-hidden="true">🔁</span><h2>${rev?rev+(rev==1?' questão para revisar':' questões para revisar'):'Revisão em dia'}</h2></div><p class="sub mini">As que você erra voltam aqui na hora, depois em 3 e em 7 dias.</p></a></div>
+  <h2 style="margin-bottom:14px">Matérias</h2><div class="gr">${M.map(m=>{const n=m.qs.filter(q=>f.has(q.id)).length;return`<a class="card" href="#/treinar/${m.slug}"><span class="ico" aria-hidden="true">${ICO[m.slug]||'📘'}</span><h2>${esc(m.nome)}</h2><div class="row"><div class="barra"><i style="width:${pct(n,m.qs.length)}%"></i></div><span class="mini sub">${n}/${m.qs.length}</span></div></a>`}).join('')}</div>`);
+}
+function materia(sl){
+  const m=M.find(x=>x.slug==sl);if(!m){location.hash='#/';return}
+  const f=feitas(),as=[...new Set(m.qs.flatMap(q=>q.a))].sort((a,b)=>a.localeCompare(b,'pt')),bancas=[...new Set(m.qs.map(q=>q.banca).filter(Boolean))].sort();
+  casca('',`<a href="#/">← Matérias</a><div class="row" style="margin:14px 0 22px"><span class="ico" aria-hidden="true">${ICO[m.slug]||'📘'}</span><h1>${esc(m.nome)}</h1></div>
+  <form class="card azul"><h2>Monte seu treino</h2><div class="filtros">
+  <label>Dificuldade<select name="d"><option value="">Todas</option>${[1,2,3,4,5].filter(d=>m.qs.some(q=>q.d==d)).map(d=>`<option value="${d}">${DIF[d]}</option>`).join('')}</select></label>
+  <label>Banca<select name="b"><option value="">Todas</option>${bancas.map(b=>`<option>${esc(b)}</option>`).join('')}</select></label>
+  <label>Questões<select name="s"><option value="">Todas</option><option value="n">Não respondidas</option><option value="e">Que errei por último</option></select></label></div>
+  <h2 style="font-size:18px;margin-top:20px">Assuntos</h2><p class="sub mini">Sem marcar nenhum, entram todos.</p>
+  <div class="lista">${as.map(a=>{const qs=m.qs.filter(q=>q.a.includes(a));return`<label class="chk"><input type="checkbox" name="a" value="${esc(a)}"><span style="flex:1">${esc(a)}</span><span class="sub mini">${qs.filter(q=>f.has(q.id)).length}/${qs.length}</span></label>`}).join('')}</div>
+  <button class="btn v" style="margin-top:22px"></button></form>`);
+  const ult=new Map(R.map(r=>[r.q,r.ok])),fm=$('form');
+  const sel=()=>{const d=new FormData(fm),a=d.getAll('a');return m.qs.filter(q=>(!d.get('d')||q.d==d.get('d'))&&(!d.get('b')||q.banca==d.get('b'))&&(!a.length||q.a.some(x=>a.includes(x)))&&(d.get('s')=='n'?!f.has(q.id):d.get('s')=='e'?ult.get(q.id)===false:true))};
+  const at=()=>{const n=sel().length,b=$('form .btn');b.disabled=!n;b.textContent=n?`Treinar ${Math.min(n,TAM)} ${n==1?'questão':'questões'}`:'Nenhuma questão com esses filtros'};
+  fm.onchange=at;at();
+  fm.onsubmit=e=>{e.preventDefault();treinar(sel(),'#/treinar/'+m.slug)};
+}
+function telaRevisar(){
+  const r=revisar();
+  casca('revisar',`<h1>Revisar</h1><div class="card roxo" style="margin-top:22px;display:grid;gap:14px"><h2>${r.length?r.length+(r.length==1?' questão esperando você':' questões esperando você'):'Nada para revisar agora'}</h2>
+  <p class="sub">${r.length?'São questões que você errou. Acerte três vezes, com intervalo entre elas, e elas saem daqui.':'Quando você errar uma questão, ela aparece aqui para tentar de novo.'}</p>${r.length?'<button class="btn v">Começar revisão</button>':'<a class="btn" href="#/">Escolher matéria</a>'}</div>
+  <div class="lista">${M.map(m=>[m,r.filter(q=>q.m==m.id).length]).filter(x=>x[1]).map(([m,n])=>`<div class="card row sp"><b>${ICO[m.slug]||'📘'} ${esc(m.nome)}</b><span class="sub">${n}</span></div>`).join('')}</div>`);
+  const b=$('main .btn.v');if(b)b.onclick=()=>treinar(r,'#/revisar');
+}
+function desempenho(){
+  const ok=R.filter(r=>r.ok).length,mq=new Map(Q.map(q=>[q.id,q])),as={},ms={};
+  for(const r of R){const q=mq.get(r.q);if(!q)continue;const s=(o,k)=>{o[k]??=[0,0];o[k][1]++;if(r.ok)o[k][0]++};s(ms,q.m);q.a.forEach(a=>s(as,a))}
+  const linha=(n,[a,b])=>`<div><div class="row sp"><b>${esc(n)}</b><span class="sub mini">${a} de ${b} · ${pct(a,b)}%</span></div><div class="barra" style="margin-top:6px"><i style="width:${pct(a,b)}%"></i></div></div>`;
+  const ord=Object.entries(as).filter(x=>x[1][1]>=2).sort((x,y)=>x[1][0]/x[1][1]-y[1][0]/y[1][1]);
+  const fraco=ord.filter(x=>x[1][0]/x[1][1]<.6).slice(0,5),forte=ord.filter(x=>x[1][0]/x[1][1]>=.8).reverse().slice(0,5);
+  casca('desempenho',`<h1>Desempenho</h1>${!R.length?'<div class="card" style="margin-top:22px;display:grid;gap:14px"><p>Resolva sua primeira questão para ver seus números aqui.</p><a class="btn v" href="#/">Começar</a></div>':`
+  <div class="gr2"><div class="card azul"><h1>${R.length}</h1><p class="sub">respostas</p></div><div class="card"><h1>${pct(ok,R.length)}%</h1><p class="sub">de acerto</p></div><div class="card amar"><h1>${sequencia()}</h1><p class="sub">${sequencia()==1?'dia seguido':'dias seguidos'}</p></div></div>
+  <div class="card"><h2>Por matéria</h2><div class="lista">${M.filter(m=>ms[m.id]).map(m=>linha(m.nome,ms[m.id])).join('')}</div></div>
+  <div class="gr2"><div class="card"><h2>Onde focar</h2><div class="lista">${fraco.map(x=>linha(...x)).join('')||'<p class="sub">Nenhum assunto abaixo de 60% com pelo menos 2 respostas.</p>'}</div></div>
+  <div class="card"><h2>Pontos fortes</h2><div class="lista">${forte.map(x=>linha(...x)).join('')||'<p class="sub">Aparecem com 80% de acerto e pelo menos 2 respostas.</p>'}</div></div></div>`}`);
+}
+/* ---------- treino ---------- */
+function texto(s,imgs=[]){
+  let i=0;const inl=l=>esc(l).replace(/&lt;(\/?)u&gt;/g,'<$1u>');let out='',tab=[];
+  const fecha=()=>{if(tab.length)out+='<table>'+tab.map(l=>'<tr>'+l.split(' | ').map(c=>`<td>${inl(c)}</td>`).join('')+'</tr>').join('')+'</table>';tab=[]};
+  for(const l of s.split('\n')){if(l.includes(' | ')){tab.push(l);continue}fecha();if(l.trim()=='[imagem]'){const u=imgs[i++];if(u)out+=`<img src="${esc(u.replace(/^concursos\//,''))}" alt="Figura da questão">`}else if(l.trim())out+=`<p>${inl(l)}</p>`}
+  fecha();return out;
+}
+async function treinar(lista,volta){
+  const f=feitas();
+  const s=lista.map(q=>[f.has(q.id)?1:0,Math.random(),q]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,TAM).map(x=>x[2]).sort((a,b)=>a.d-b.d);
+  raiz.innerHTML='<p style="padding:40px;text-align:center">Separando suas questões…</p>';
+  const{data,error}=await sb.from('questoes').select('id,enunciado,imagens,explicacao,textos_base(conteudo),alternativas(id,letra,texto,correta)').in('id',s.map(q=>q.id));
+  if(error){alert('Não foi possível abrir as questões. Verifique a conexão e tente de novo.');return rota()}
+  const mp=new Map(data.map(x=>[x.id,x]));
+  T={qs:s.filter(q=>mp.has(q.id)).map(q=>({...q,...mp.get(q.id)})),i:0,ok:0,volta};
+  T.qs.forEach(q=>q.alternativas.sort((a,b)=>a.letra.localeCompare(b.letra)));
+  history.pushState(null,'','#/treino');questao();
+}
+function questao(){
+  const q=T.qs[T.i],m=M.find(x=>x.id==q.m);T.sel=null;T.feito=false;T.t0=Date.now();
+  raiz.innerHTML=`<div class="tr"><div class="row"><button class="x" aria-label="Sair do treino">✕</button><div class="barra"><i style="width:${pct(T.i,T.qs.length)}%"></i></div><b class="sub">${T.i+1}/${T.qs.length}</b></div>
+  <div class="row wrap" style="margin-top:14px;gap:8px"><span class="tag">${esc(m.nome)}</span>${q.a.map(a=>`<span class="tag">${esc(a)}</span>`).join('')}<span class="tag">${DIF[q.d]}</span></div><p class="mini sub" style="margin-top:8px">${esc(q.fonte)}</p>
+  ${q.textos_base?`<details class="card azul" open><summary>Texto de apoio</summary><div class="enun">${texto(q.textos_base.conteudo)}</div></details>`:''}
+  <div class="enun">${texto(q.enunciado,q.imagens)}</div>
+  ${q.alternativas.map((a,i)=>`<div class="op"><button class="o" data-i="${i}" aria-pressed="false"><b>${esc(a.letra)}</b><span>${texto(a.texto).replace(/<\/?p>/g,'')}</span></button><button class="c" data-c="${i}" aria-label="Riscar alternativa ${esc(a.letra)}" title="Riscar">✂</button></div>`).join('')}
+  </div><div class="pe"><div><button class="btn v" id="ir" disabled>Responder</button></div></div>`;
+  scrollTo(0,0);
+  $('.x').onclick=()=>{const v=T.volta;T=null;location.hash=v};
+  $$('.o').forEach(b=>b.onclick=()=>marcar(+b.dataset.i));
+  $$('.c').forEach(b=>b.onclick=()=>{const o=b.parentNode,i=+b.dataset.c;o.classList.toggle('cut');if(o.classList.contains('cut')&&T.sel==i){T.sel=null;$$('.o').forEach(x=>{x.classList.remove('sel');x.ariaPressed='false'});$('#ir').disabled=true}});
+  $('#ir').onclick=responder;
+}
+function marcar(i){if(T.feito||!$$('.o')[i])return;T.sel=i;$$('.o').forEach((b,j)=>{b.classList.toggle('sel',i==j);b.ariaPressed=String(i==j);if(i==j)b.parentNode.classList.remove('cut')});$('#ir').disabled=false}
+async function responder(){
+  if(T.feito||T.sel==null)return;T.feito=true;
+  const q=T.qs[T.i],a=q.alternativas[T.sel],c=q.alternativas.findIndex(x=>x.correta),ok=a.correta,bs=$$('.o');
+  bs.forEach((b,j)=>{b.disabled=true;b.classList.remove('sel');if(j==c)b.classList.add('ok');else if(j==T.sel)b.classList.add('no')});$$('.c').forEach(x=>x.style.visibility='hidden');
+  if(ok)T.ok++;
+  const pe=$('.pe'),fim=T.i+1==T.qs.length;pe.className='pe '+(ok?'ok':'no');
+  pe.innerHTML=`<div><div role="status"><h2>${ok?'Isso aí, resposta certa!':'Não foi dessa vez. Gabarito: '+esc(q.alternativas[c]?.letra)}</h2></div>${q.explicacao?`<div class="enun" style="margin:0;font-size:16px">${texto(q.explicacao)}</div>`:''}<p class="msg e" id="falha" hidden></p><button class="btn ${ok?'v':'r'}" id="ir">${fim?'Ver resultado':'Continuar'}</button></div>`;
+  $('#ir').onclick=()=>{T.i++;T.i<T.qs.length?questao():resultado()};$('#ir').focus({preventScroll:true});
+  $('.tr').style.paddingBottom=pe.offsetHeight+30+'px';
+  const linha={questao_id:q.id,alternativa_id:a.id,tempo_segundos:Math.round((Date.now()-T.t0)/1000)};
+  const reg={q:q.id,t:new Date(),ok};
+  const salvar=async()=>{if(!R.includes(reg))R.push(reg);const{error}=await sb.from('respostas').insert(linha);if(!error){pe.querySelector('#falha')?.setAttribute('hidden','');return}
+    R=R.filter(x=>x!==reg);const p=pe.querySelector('#falha');if(p){p.hidden=false;p.innerHTML='Esta resposta não foi salva. <button class="lk">Tentar de novo</button>';p.querySelector('button').onclick=salvar}};
+  salvar();
+}
+function resultado(){
+  const n=T.qs.length,ok=T.ok,p=pct(ok,n),v=T.volta;T=null;
+  raiz.innerHTML=`<div class="tr fim"><span style="font-size:64px" aria-hidden="true">${p>=80?'🏆':p>=50?'💪':'🌱'}</span><h1>${p>=80?'Mandou muito bem!':p>=50?'Bom treino!':'Cada erro ensina!'}</h1><div class="num">${p}%</div><p class="sub">Você acertou ${ok} de ${n}. ${p<100?'As que errou já estão na sua revisão.':''}</p><p><b>🔥 ${sequencia()}</b> ${sequencia()==1?'dia seguido':'dias seguidos'}</p><a class="btn v" href="${v}">Continuar treinando</a><a class="btn" href="#/">Ir para o início</a></div>`;
+}
+document.addEventListener('keydown',e=>{if(!T||!$('.pe')||e.ctrlKey||e.metaKey||e.altKey)return;const i='abcde'.indexOf(e.key.toLowerCase());if(e.key.length==1&&i>=0)marcar(i);else if(e.key=='Enter'&&(e.target.matches('.o.sel')||!e.target.closest('button,summary,a'))){e.preventDefault();$('#ir')?.click()}});
+/* ---------- rotas ---------- */
+function rota(){
+  if(!user||recuperando)return;T=null;const h=location.hash.replace(/^#\/?/,'').split('/');
+  if(h[0]=='treinar'&&h[1])materia(h[1]);else if(h[0]=='revisar')telaRevisar();else if(h[0]=='desempenho')desempenho();else inicio();
+}
+addEventListener('hashchange',rota);addEventListener('popstate',()=>{if(location.hash!='#/treino')rota()});
+async function iniciar(u){
+  user=u;if(!u){Q=[];R=[];M=[];T=null;return entrada()}
+  try{await carregar();rota()}catch(e){console.error(e);raiz.innerHTML='<div class="tr fim"><h1>Não consegui carregar as questões</h1><p class="sub">Verifique sua conexão e tente de novo.</p><button class="btn v" onclick="location.reload()">Tentar de novo</button></div>'}
+}
+if(!sb)raiz.innerHTML='<div class="tr fim"><h1>Sem conexão</h1><p class="sub">Não foi possível carregar o site. Verifique a internet e atualize a página.</p></div>';
+else sb.auth.onAuthStateChange((ev,s)=>setTimeout(()=>{
+  if(ev=='PASSWORD_RECOVERY'){recuperando=true;user=s.user;return entrada('nova')}
+  const u=s?.user||null;if(ev=='INITIAL_SESSION'||u?.id!==user?.id)if(!recuperando)iniciar(u);
+}));
+</script>
+</body>
+</html>

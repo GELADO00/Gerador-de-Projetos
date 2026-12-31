@@ -16,3 +16,10 @@ A dificuldade atribuída pela IA é uma estimativa (1 a 5).
 - `[imagem]` marca a posição da figura; o arquivo fica em `imagens/` e o caminho em `questoes.imagens`.
 - Lotes são cadastrados com `supabase/importar_questoes.sql` (rodar depois do `schema.sql`).
   Questão repetida é recusada pelo `hash`; nesse caso, vincule a existente em `prova_questoes`.
+
+## Site
+`index.html` é o site inteiro (sem etapa de build): login, treino por matéria, revisão dos erros e desempenho.
+Para testar: `python3 -m http.server` na raiz do repositório e abrir `/concursos/`.
+Depois de publicar, coloque o endereço em Supabase > Authentication > URL Configuration
+(Site URL e Redirect URLs), para os links de confirmação e de senha funcionarem.
+As resoluções em `questoes.explicacao` foram escritas por IA e precisam de conferência.
