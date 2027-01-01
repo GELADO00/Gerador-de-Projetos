@@ -130,6 +130,18 @@ alter table respostas enable row level security;
 create policy minhas_respostas on respostas for all to authenticated
   using (usuario_id = (select auth.uid())) with check (usuario_id = (select auth.uid()));
 
+-- Questões que o usuário marcou com a bandeira (erro de texto, gabarito, classificação...)
+create table sinalizacoes (
+  usuario_id uuid not null default auth.uid() references auth.users on delete cascade,
+  questao_id bigint not null references questoes on delete cascade,
+  criada_em timestamptz not null default now(),
+  primary key (usuario_id, questao_id)
+);
+create index on sinalizacoes (questao_id);
+alter table sinalizacoes enable row level security;
+create policy minhas_sinalizacoes on sinalizacoes for all to authenticated
+  using (usuario_id = (select auth.uid())) with check (usuario_id = (select auth.uid()));
+
 -- ===== Matérias iniciais =====
 insert into materias (nome) values
   ('Língua Portuguesa'), ('Raciocínio Lógico Matemático'), ('Informática'),
