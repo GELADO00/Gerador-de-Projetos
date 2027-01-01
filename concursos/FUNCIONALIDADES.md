@@ -1,6 +1,6 @@
 # Próximas funcionalidades
 
-## 1. Lições guiadas (em definição, não iniciar)
+## 1. Lições guiadas (estrutura pronta; falta o conteúdo)
 Aula curta e interativa que ensina um assunto antes das questões. Referência: telas enviadas pelo
 usuário (lição de sinônimos em inglês, do início ao fim, e a trilha de lições). O desenho será definido em conjunto.
 
@@ -20,12 +20,10 @@ Observado nas telas:
 - Topo da trilha: dias seguidos, moedas/pontos, perfil e calendário da semana com setas.
 - Menu: Treinar, Aprender, Ranking, Mais.
 
-A definir:
-- Trilha por dia (como na referência) ou por matéria, no ritmo do usuário.
-- Se a lição futura fica bloqueada ou pode ser aberta fora de ordem.
-- O que acontece ao errar no teste final (refazer? menos estrelas?).
-- Regra dos pontos e para que servem. Ranking só faz sentido com mais usuários.
-- Por onde começar: inglês ou as matérias já cadastradas.
-- Quem escreve as lições e como são revisadas (conteúdo próprio, sem copiar o da referência).
-- Se errar na lição conta no desempenho e na revisão.
-- Como a lição se liga ao treino do mesmo assunto.
+Decidido:
+- Trilha por matéria, no ritmo do usuário; a próxima lição é indicada, mas todas ficam abertas.
+- Teste final pode ser refeito; vale o melhor resultado em estrelas.
+- Errar na lição não conta no desempenho. Concluir conta como dia de estudo.
+- A lição oferece o treino do mesmo assunto. Pontos e ranking ficam para depois.
+
+Falta: escrever e revisar as lições (formato em LICOES.md). "Porcentagem sem fórmula" é o exemplo inicial.
