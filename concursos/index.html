@@ -243,7 +243,7 @@ function desempenho(){
 }
 /* ---------- treino ---------- */
 function texto(s,imgs=[]){
-  let i=0;const inl=l=>esc(l).replace(/&lt;(\/?)u&gt;/g,'<$1u>');let out='',tab=[];
+  let i=0;const inl=l=>esc(l).replace(/&lt;(\/?[ub])&gt;/g,'<$1>');let out='',tab=[];
   const fecha=()=>{if(tab.length)out+='<table>'+tab.map(l=>'<tr>'+l.split(' | ').map(c=>`<td>${inl(c)}</td>`).join('')+'</tr>').join('')+'</table>';tab=[]};
   for(const l of s.split('\n')){if(l.includes(' | ')){tab.push(l);continue}fecha();if(l.trim()=='[imagem]'){const u=imgs[i++];if(u)out+=`<img src="${esc(u.replace(/^concursos\//,''))}" alt="Figura da questão">`}else if(l.trim())out+=`<p>${inl(l)}</p>`}
   fecha();return out;
@@ -310,7 +310,7 @@ function resultado(){
 }
 document.addEventListener('keydown',e=>{if(!T||!$('.pe')||e.ctrlKey||e.metaKey||e.altKey)return;const i='abcde'.indexOf(e.key.toLowerCase());if(e.key.length==1&&i>=0)marcar(i);else if(e.key=='Enter'&&(e.target.matches('.op.sel .o')||!e.target.closest('button,summary,a'))){e.preventDefault();$('#ir')?.click()}});
 /* ---------- lições ---------- */
-const rico=s=>esc(s).replace(/&lt;(\/?)u&gt;/g,'<$1u>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(?=\S)(.+?)\*/g,'<em>$1</em>').replace(/\n/g,'<br>');
+const rico=s=>esc(s).replace(/&lt;(\/?[ub])&gt;/g,'<$1>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(?=\S)(.+?)\*/g,'<em>$1</em>').replace(/\n/g,'<br>');
 const melhor=id=>LF.filter(x=>x.l==id).reduce((a,x)=>Math.max(a,x.a),-1);
 const estrelas=n=>`<span class="est" role="img" aria-label="${n} de 3 estrelas">${[1,2,3].map(i=>i<=n?'★':'<i>★</i>').join('')}</span>`;
 const BANDEIRA='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 21V4c3-2 6 2 9 1s4-1 5-1v10c-3 1-5 1-7 0s-5-1-7 1"/></svg>';
