@@ -14,6 +14,7 @@ A dificuldade atribuída pela IA é uma estimativa (1 a 5).
 ## Formato
 - Sublinhado no enunciado: `<u>...</u>`. Negrito: `<b>...</b>`.
 - `[imagem]` marca a posição da figura; o arquivo fica em `imagens/` e o caminho em `questoes.imagens`.
+- Juros, descontos, equivalência, séries de pagamentos e amortização entram na matéria `Matemática Financeira`; o resto em `Matemática`.
 - Lotes são cadastrados com `supabase/importar_questoes.sql` (rodar depois do `schema.sql`).
   Questão repetida é recusada pelo `hash`; nesse caso, vincule a existente em `prova_questoes`.
 

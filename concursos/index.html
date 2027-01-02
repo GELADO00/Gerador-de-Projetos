@@ -122,7 +122,7 @@ const sb=window.supabase&&supabase.createClient('https://pfnisjfnxwiktumdeerr.su
 const raiz=document.getElementById('raiz'), $=s=>raiz.querySelector(s), $$=s=>[...raiz.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const ICO={'lingua-portuguesa':'📜','raciocinio-logico-matematico':'🧮','informatica':'💻','direito-constitucional':'🏛️','direito-administrativo':'⚖️','etica-no-servico-publico':'🤝','administracao':'📊','geografia':'🌎'};
+const ICO={'lingua-portuguesa':'📜','raciocinio-logico-matematico':'🧮','matematica':'➗','matematica-financeira':'💰','informatica':'💻','direito-constitucional':'🏛️','direito-administrativo':'⚖️','etica-no-servico-publico':'🤝','administracao':'📊','geografia':'🌎'};
 const DIF=['','Muito fácil','Fácil','Média','Difícil','Muito difícil'];
 const MARCA='<svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#2dce57"/><path d="M9 17l5 5 10-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 let user=null, Q=[], M=[], R=[], T=null, S=new Set(), L=null, LI=[], LF=[], LS=new Set(), recuperando=false;

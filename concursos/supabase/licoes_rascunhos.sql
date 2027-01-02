@@ -374,7 +374,28 @@ $j$[{"tipo":"pergunta","t":"O atendimento à pessoa com deficiência deve ser:",
 join materias m on m.nome=v.materia
 join assuntos a on a.materia_id=m.id and a.nome=v.assunto and a.pai_id is null;
 
--- Nona leva (20 lições): mais 10 lições.
+-- Separa Matemática Financeira (rodar uma vez, antes da nona leva).
+do $$
+declare velha bigint; nova bigint; ids bigint[]; n_qa int; n_qa2 int;
+begin
+  select id into strict velha from materias where nome='Matemática';
+  insert into materias (nome) values ('Matemática Financeira') returning id into nova;
+  select array_agg(id) into ids from assuntos where materia_id=velha and nome in
+    ('Juros simples','Juros compostos','Taxas de juros','Descontos','Equivalência de capitais','Séries de pagamentos','Sistemas de amortização');
+  create temp table _qa on commit drop as select * from questao_assuntos where assunto_id = any(ids);
+  create temp table _li on commit drop as select id, assunto_id from licoes where assunto_id = any(ids);
+  select count(*) into n_qa from _qa;
+  delete from questao_assuntos where assunto_id = any(ids);
+  update licoes set assunto_id=null where id in (select id from _li);
+  update assuntos set materia_id=nova where id = any(ids);
+  update questoes set materia_id=nova where id in (select questao_id from _qa);
+  insert into questao_assuntos (questao_id, assunto_id, materia_id) select questao_id, assunto_id, nova from _qa;
+  get diagnostics n_qa2 = row_count;
+  update licoes l set materia_id=nova, assunto_id=x.assunto_id from _li x where x.id=l.id;
+  if n_qa<>n_qa2 then raise exception 'contagem diferente: % %', n_qa, n_qa2; end if;
+end $$;
+
+-- Nona leva: mais 20 lições.
 insert into licoes (materia_id,assunto_id,ordem,titulo,resumo,telas,teste)
 select a.materia_id,a.id,v.ordem,v.titulo,v.resumo,v.telas::jsonb,v.teste::jsonb
 from (values
